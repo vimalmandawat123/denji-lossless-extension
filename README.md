@@ -112,7 +112,7 @@ curl -i "http://localhost:3000/stream/<track_id>?quality=LOSSLESS"
 
 ## Credits
 
-All source files and provider implementations provided by [Silly Kat](https://github.com/KATx-dev).
+All source files and provider implementations provided by [Vimal](https://www.instagram.com/vimal_.meena?cnvx=MW0xMTlqMWJlYjF2bQ==).
 
 ## License
 
