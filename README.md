@@ -3,7 +3,7 @@
 </p>
 
 <p align="center">
-  A self-hosted lossless audio addon for Echo Music, powered by multi-provider streaming.
+  A self-hosted lossless audio addon for Bitchord,Echo Music, powered by multi-provider streaming.
 </p>
 
 ## Overview
@@ -112,7 +112,7 @@ curl -i "http://localhost:3000/stream/<track_id>?quality=LOSSLESS"
 
 ## Credits
 
-All source files and provider implementations provided by [Vimal](https://www.instagram.com/vimal_.meena?cnvx=MW0xMTlqMWJlYjF2bQ==).
+[Vimal](https://www.instagram.com/vimal_.meena?cnvx=MW0xMTlqMWJlYjF2bQ==).
 
 ## License
 
