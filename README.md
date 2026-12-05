@@ -3,7 +3,7 @@
 </p>
 
 <p align="center">
-  A self-hosted lossless audio addon for Bitchord,Echo Music, powered by multi-provider streaming.
+  A self-hosted lossless audio addon for Bitchord, Echo Music, powered by multi-provider streaming.
 </p>
 
 ## Overview
