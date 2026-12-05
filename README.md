@@ -30,9 +30,9 @@ All other provider settings include preconfigured defaults.
 
 From your Vercel project dashboard, copy the production deployment URL (e.g. `https://lossless-extension-xxxx.vercel.app`). Do not append `/search` or `/stream` paths.
 
-### 3. Connect to Echo Music
+### 3. Connect to Echo Music, Bitchord
 
-1. Open **Echo Music**.
+1. Open **Echo Music, Bitchord**.
 2. Go to **Settings → Sources → Add an Addon**.
 3. Set an addon name (e.g. `Lossless`) and paste your deployment URL into **Server URL**.
 4. Save and enable the addon.
